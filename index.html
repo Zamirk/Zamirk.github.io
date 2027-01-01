@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A directory of Samir Kahvedzic’s interactive projects. Explore the toothpick conjectures, follow the proof and read the illustrated notes.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Samir Kahvedzic · Project directory</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://zamirk.github.io/">
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="forward" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+    <symbol id="growth" viewBox="0 0 24 24"><path d="M2 16h6v6M8 16l8-8m0-6v6h6"/></symbol>
+    <symbol id="steps" viewBox="0 0 24 24"><path d="M2 19h6v-6h6V7h7M17 3l4 4-4 4"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h4"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+  </svg>
+  <div class="page">
+    <header>
+      <span class="byline"><img src="assets/mark.svg" width="36" height="36" alt="">Samir Kahvedzic</span>
+      <a class="profile" href="https://github.com/Zamirk">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </header>
+    <main>
+      <h1>Project directory</h1>
+      <article id="toothpick-conjectures" aria-labelledby="toothpick-heading">
+        <div class="copy">
+          <div class="category">Interactive mathematics</div>
+          <h2 id="toothpick-heading">Toothpick<br>conjectures</h2>
+          <p>Start with one diagonal. Why do exactly 32 new edges appear two rounds after each power of two from 8 onward?</p>
+          <nav aria-label="Toothpick project">
+            <a class="primary" href="/toothpick-conjectures/">
+              <svg aria-hidden="true"><use href="#growth"/></svg>Open growth explorer<svg aria-hidden="true"><use href="#forward"/></svg>
+            </a>
+            <a href="/toothpick-conjectures/proof.html">
+              <svg aria-hidden="true"><use href="#steps"/></svg>Walk through the proof<svg aria-hidden="true"><use href="#forward"/></svg>
+            </a>
+            <a href="/toothpick-conjectures/Toothpick-conjectures.pdf">
+              <svg aria-hidden="true"><use href="#paper"/></svg>Illustrated notes <small>PDF</small><svg aria-hidden="true"><use href="#forward"/></svg>
+            </a>
+            <a href="https://github.com/Zamirk/toothpick-conjectures">
+              <svg aria-hidden="true"><use href="#code"/></svg>Lean proofs on GitHub<svg aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </nav>
+        </div>
+        <figure>
+          <fieldset>
+            <legend>Round</legend>
+            <label><input type="radio" name="round" value="10"><span>10</span></label>
+            <label><input type="radio" name="round" value="18" checked><span>18</span></label>
+            <label><input type="radio" name="round" value="34"><span>34</span></label>
+          </fieldset>
+          <div class="diagram">
+            <img class="r10" src="assets/round-10.svg" alt="Round 10 has 209 edges, of which 32 are new.">
+            <img class="r18" src="assets/round-18.svg" alt="Round 18 has 709 edges, of which 32 are new.">
+            <img class="r34" src="assets/round-34.svg" alt="Round 34 has 2,753 edges, of which 32 are new.">
+          </div>
+          <figcaption><span>Earlier edges</span><span>32 new edges</span></figcaption>
+        </figure>
+      </article>
+    </main>
+    <footer><span>Samir Kahvedzic</span><a href="https://github.com/Zamirk?tab=repositories">All repositories <svg aria-hidden="true"><use href="#out"/></svg></a></footer>
+  </div>
+</body>
+</html>
